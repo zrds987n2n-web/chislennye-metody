@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img">
+<title>Доля точек, чувствительных к возмущению</title>
+<rect width="760" height="420" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#192d3e">
+<g font-size="18" font-weight="bold">
+<text x="380" y="28" text-anchor="middle">Доля точек, чувствительных к возмущению</text>
+</g>
+<path d="M 88.0 55 V 330" stroke="#e1e8ed"/>
+<text x="88.0" y="349" text-anchor="middle">2</text>
+<path d="M 194.66666666666669 55 V 330" stroke="#e1e8ed"/>
+<text x="194.66666666666669" y="349" text-anchor="middle">10</text>
+<path d="M 328.0 55 V 330" stroke="#e1e8ed"/>
+<text x="328.0" y="349" text-anchor="middle">20</text>
+<path d="M 461.3333333333333 55 V 330" stroke="#e1e8ed"/>
+<text x="461.3333333333333" y="349" text-anchor="middle">30</text>
+<path d="M 594.6666666666667 55 V 330" stroke="#e1e8ed"/>
+<text x="594.6666666666667" y="349" text-anchor="middle">40</text>
+<path d="M 728.0 55 V 330" stroke="#e1e8ed"/>
+<text x="728.0" y="349" text-anchor="middle">50</text>
+<path d="M 88 330.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="334.0" text-anchor="end">0</text>
+<path d="M 88 275.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="279.0" text-anchor="end">20</text>
+<path d="M 88 220.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="224.0" text-anchor="end">40</text>
+<path d="M 88 165.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="169.0" text-anchor="end">60</text>
+<path d="M 88 110.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="114.0" text-anchor="end">80</text>
+<path d="M 88 55.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="59.0" text-anchor="end">100</text>
+<path d="M 88 55 V 330 H 728" fill="none" stroke="#516578"/>
+<text x="408.0" y="376" text-anchor="middle">Модуль b</text>
+<g transform="translate(22 192.5) rotate(-90)">
+<text x="0" y="0" text-anchor="middle">Доля точек, %</text>
+</g>
+<polyline points="88.00,55.00 101.33,55.00 114.67,72.19 128.00,66.00 141.33,85.56 154.67,88.67 168.00,110.86 181.33,92.35 194.67,88.00 208.00,80.00 221.33,116.11 234.67,76.15 248.00,102.70 261.33,141.78 274.67,115.16 288.00,82.60 301.33,94.04 314.67,77.09 328.00,128.56 341.33,135.44 354.67,80.57 368.00,73.19 381.33,104.18 394.67,87.56 408.00,94.46 421.33,99.89 434.67,106.21 448.00,69.71 461.33,111.53 474.67,95.35 488.00,135.30 501.33,118.13 514.67,104.24 528.00,147.49 541.33,135.84 554.67,79.91 568.00,97.66 581.33,134.91 594.67,139.22 608.00,81.34 621.33,111.75 634.67,88.32 648.00,125.17 661.33,155.36 674.67,80.34 688.00,66.33 701.33,102.15 714.67,103.56 728.00,114.73" fill="none" stroke="#1868ad" stroke-width="2"/>
+<circle cx="88.00" cy="55.00" r="3" fill="#1868ad"/>
+<circle cx="101.33" cy="55.00" r="3" fill="#1868ad"/>
+<circle cx="114.67" cy="72.19" r="3" fill="#1868ad"/>
+<circle cx="128.00" cy="66.00" r="3" fill="#1868ad"/>
+<circle cx="141.33" cy="85.56" r="3" fill="#1868ad"/>
+<circle cx="154.67" cy="88.67" r="3" fill="#1868ad"/>
+<circle cx="168.00" cy="110.86" r="3" fill="#1868ad"/>
+<circle cx="181.33" cy="92.35" r="3" fill="#1868ad"/>
+<circle cx="194.67" cy="88.00" r="3" fill="#1868ad"/>
+<circle cx="208.00" cy="80.00" r="3" fill="#1868ad"/>
+<circle cx="221.33" cy="116.11" r="3" fill="#1868ad"/>
+<circle cx="234.67" cy="76.15" r="3" fill="#1868ad"/>
+<circle cx="248.00" cy="102.70" r="3" fill="#1868ad"/>
+<circle cx="261.33" cy="141.78" r="3" fill="#1868ad"/>
+<circle cx="274.67" cy="115.16" r="3" fill="#1868ad"/>
+<circle cx="288.00" cy="82.60" r="3" fill="#1868ad"/>
+<circle cx="301.33" cy="94.04" r="3" fill="#1868ad"/>
+<circle cx="314.67" cy="77.09" r="3" fill="#1868ad"/>
+<circle cx="328.00" cy="128.56" r="3" fill="#1868ad"/>
+<circle cx="341.33" cy="135.44" r="3" fill="#1868ad"/>
+<circle cx="354.67" cy="80.57" r="3" fill="#1868ad"/>
+<circle cx="368.00" cy="73.19" r="3" fill="#1868ad"/>
+<circle cx="381.33" cy="104.18" r="3" fill="#1868ad"/>
+<circle cx="394.67" cy="87.56" r="3" fill="#1868ad"/>
+<circle cx="408.00" cy="94.46" r="3" fill="#1868ad"/>
+<circle cx="421.33" cy="99.89" r="3" fill="#1868ad"/>
+<circle cx="434.67" cy="106.21" r="3" fill="#1868ad"/>
+<circle cx="448.00" cy="69.71" r="3" fill="#1868ad"/>
+<circle cx="461.33" cy="111.53" r="3" fill="#1868ad"/>
+<circle cx="474.67" cy="95.35" r="3" fill="#1868ad"/>
+<circle cx="488.00" cy="135.30" r="3" fill="#1868ad"/>
+<circle cx="501.33" cy="118.13" r="3" fill="#1868ad"/>
+<circle cx="514.67" cy="104.24" r="3" fill="#1868ad"/>
+<circle cx="528.00" cy="147.49" r="3" fill="#1868ad"/>
+<circle cx="541.33" cy="135.84" r="3" fill="#1868ad"/>
+<circle cx="554.67" cy="79.91" r="3" fill="#1868ad"/>
+<circle cx="568.00" cy="97.66" r="3" fill="#1868ad"/>
+<circle cx="581.33" cy="134.91" r="3" fill="#1868ad"/>
+<circle cx="594.67" cy="139.22" r="3" fill="#1868ad"/>
+<circle cx="608.00" cy="81.34" r="3" fill="#1868ad"/>
+<circle cx="621.33" cy="111.75" r="3" fill="#1868ad"/>
+<circle cx="634.67" cy="88.32" r="3" fill="#1868ad"/>
+<circle cx="648.00" cy="125.17" r="3" fill="#1868ad"/>
+<circle cx="661.33" cy="155.36" r="3" fill="#1868ad"/>
+<circle cx="674.67" cy="80.34" r="3" fill="#1868ad"/>
+<circle cx="688.00" cy="66.33" r="3" fill="#1868ad"/>
+<circle cx="701.33" cy="102.15" r="3" fill="#1868ad"/>
+<circle cx="714.67" cy="103.56" r="3" fill="#1868ad"/>
+<circle cx="728.00" cy="114.73" r="3" fill="#1868ad"/>
+</g>
+</svg>

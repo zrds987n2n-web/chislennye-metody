@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img">
+<title>Время подсчёта по полному диапазону</title>
+<rect width="760" height="420" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#192d3e">
+<g font-size="18" font-weight="bold">
+<text x="380" y="28" text-anchor="middle">Время подсчёта по полному диапазону</text>
+</g>
+<path d="M 88.0 55 V 330" stroke="#e1e8ed"/>
+<text x="88.0" y="349" text-anchor="middle">100</text>
+<path d="M 240.67880151029203 55 V 330" stroke="#e1e8ed"/>
+<text x="240.67880151029203" y="349" text-anchor="middle">300</text>
+<path d="M 408.0 55 V 330" stroke="#e1e8ed"/>
+<text x="408.0" y="349" text-anchor="middle">1000</text>
+<path d="M 560.678801510292 55 V 330" stroke="#e1e8ed"/>
+<text x="560.678801510292" y="349" text-anchor="middle">3000</text>
+<path d="M 728.0 55 V 330" stroke="#e1e8ed"/>
+<text x="728.0" y="349" text-anchor="middle">10000</text>
+<path d="M 88 330.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="334.0" text-anchor="end">1e-05</text>
+<path d="M 88 284.1666666666667 H 728" stroke="#e1e8ed"/>
+<text x="79" y="288.1666666666667" text-anchor="end">0.0001</text>
+<path d="M 88 238.33333333333331 H 728" stroke="#e1e8ed"/>
+<text x="79" y="242.33333333333331" text-anchor="end">0.001</text>
+<path d="M 88 192.5 H 728" stroke="#e1e8ed"/>
+<text x="79" y="196.5" text-anchor="end">0.01</text>
+<path d="M 88 146.66666666666666 H 728" stroke="#e1e8ed"/>
+<text x="79" y="150.66666666666666" text-anchor="end">0.1</text>
+<path d="M 88 100.83333333333334 H 728" stroke="#e1e8ed"/>
+<text x="79" y="104.83333333333334" text-anchor="end">1</text>
+<path d="M 88 55.0 H 728" stroke="#e1e8ed"/>
+<text x="79" y="59.0" text-anchor="end">10</text>
+<path d="M 88 55 V 330 H 728" fill="none" stroke="#516578"/>
+<text x="408.0" y="376" text-anchor="middle">Модуль b · лог. шкала</text>
+<g transform="translate(22 192.5) rotate(-90)">
+<text x="0" y="0" text-anchor="middle">Время, с · лог. шкала</text>
+</g>
+<polyline points="88.00,250.22 240.68,209.77 408.00,155.26 560.68,116.22 728.00,68.34" fill="none" stroke="#1868ad" stroke-width="2"/>
+<circle cx="88.00" cy="250.22" r="3" fill="#1868ad"/>
+<circle cx="240.68" cy="209.77" r="3" fill="#1868ad"/>
+<circle cx="408.00" cy="155.26" r="3" fill="#1868ad"/>
+<circle cx="560.68" cy="116.22" r="3" fill="#1868ad"/>
+<circle cx="728.00" cy="68.34" r="3" fill="#1868ad"/>
+<path d="M 146 400 h 22" stroke="#1868ad" stroke-width="3"/>
+<text x="175" y="404" text-anchor="start">count_naive</text>
+<polyline points="88.00,312.74 240.68,286.82 408.00,253.76 560.68,229.29 728.00,202.22" fill="none" stroke="#bb4508" stroke-width="2"/>
+<circle cx="88.00" cy="312.74" r="3" fill="#bb4508"/>
+<circle cx="240.68" cy="286.82" r="3" fill="#bb4508"/>
+<circle cx="408.00" cy="253.76" r="3" fill="#bb4508"/>
+<circle cx="560.68" cy="229.29" r="3" fill="#bb4508"/>
+<circle cx="728.00" cy="202.22" r="3" fill="#bb4508"/>
+<path d="M 331 400 h 22" stroke="#bb4508" stroke-width="3"/>
+<text x="360" y="404" text-anchor="start">count_fastpow</text>
+<polyline points="88.00,325.32 240.68,305.15 408.00,277.83 560.68,256.32 728.00,230.29" fill="none" stroke="#16835c" stroke-width="2"/>
+<circle cx="88.00" cy="325.32" r="3" fill="#16835c"/>
+<circle cx="240.68" cy="305.15" r="3" fill="#16835c"/>
+<circle cx="408.00" cy="277.83" r="3" fill="#16835c"/>
+<circle cx="560.68" cy="256.32" r="3" fill="#16835c"/>
+<circle cx="728.00" cy="230.29" r="3" fill="#16835c"/>
+<path d="M 516 400 h 22" stroke="#16835c" stroke-width="3"/>
+<text x="545" y="404" text-anchor="start">count_iter</text>
+</g>
+</svg>
