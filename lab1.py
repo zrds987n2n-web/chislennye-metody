@@ -1,5 +1,3 @@
-"""Лабораторная № 1. Запуск примера: python lab.py."""
-
 from collections import Counter
 from fractions import Fraction
 import subprocess
@@ -8,13 +6,11 @@ from time import perf_counter
 
 K = 500
 
-
 def _naive_power(a: int, y: int, b: int) -> int:
     residue = 1
     for _ in range(y):
         residue = residue * a % b
     return residue
-
 
 def count_naive(a: int, b: int, c: int) -> int:
     count = 0
@@ -23,10 +19,8 @@ def count_naive(a: int, b: int, c: int) -> int:
             count += 1
     return count
 
-
 def count_fastpow(a: int, b: int, c: int) -> int:
     return sum(pow(a, y, b) == c for y in range(b))
-
 
 def residues(a, b):
     # Начинаем с a**0 = 1, в том числе при a = 0.
@@ -36,29 +30,22 @@ def residues(a, b):
         residue = residue * a % b
         yield residue
 
-
 def count_iter(a: int, b: int, c: int) -> int:
     return sum(residue == c for residue in residues(a, b))
 
-
 def sparse_exponents(b: int) -> set[int]:
-    # // округляет вниз, а множество убирает повторы.
     return {i * (b - 1) // (K - 1) for i in range(K)}
-
 
 def count_sp_naive(a: int, b: int, c: int) -> int:
     return sum(_naive_power(a, y, b) == c for y in sparse_exponents(b))
 
-
 def count_sp_fastpow(a: int, b: int, c: int) -> int:
     return sum(pow(a, y, b) == c for y in sparse_exponents(b))
-
 
 def count_sp_iter(a: int, b: int, c: int) -> int:
     exponents = sparse_exponents(b)
     return sum(y in exponents and residue == c
                for y, residue in enumerate(residues(a, b)))
-
 
 def perturbations(point):
     a, b, c = point
@@ -69,14 +56,12 @@ def perturbations(point):
             yield f"b{sign}1", (a % new_b, new_b, c % new_b)
         yield f"c{sign}1", (a, b, (c + step) % b)
 
-
 def sensitivity(point, neighbor, count, new_count):
     input_changes = []
     for old, new in zip(point, neighbor):
         input_changes.append(Fraction(abs(new - old), max(abs(old), 1)))
     output_change = Fraction(abs(new_count - count), max(count, 1))
     return output_change / max(input_changes)
-
 
 def condition_number(point, counter=count_iter):
     count = counter(*point)
@@ -86,7 +71,6 @@ def condition_number(point, counter=count_iter):
         change = sensitivity(point, neighbor, count, new_count)
         maximum = max(maximum, change)
     return maximum
-
 
 def demo():
     print("Точка (a, b, c) | Наивный | Быстрый | Итеративный")
@@ -105,7 +89,6 @@ def demo():
     print("\nРазреженная модель, a = 2 и c = 1")
     for b in (10**6, 10**9, 10**12):
         print(f"b = {b}: число обусловленности = {condition_number((2, b, 1), count_sp_fastpow)}")
-
 
 def study():
     distribution = Counter()
@@ -132,7 +115,6 @@ def study():
     print("Устойчивая точка:", stable_point)
     print("Частоты для гистограммы:", dict(sorted(distribution.items())))
 
-
 def measure(counter, b):
     start = perf_counter()
     counter(2, b, 1)
@@ -144,7 +126,6 @@ def measure(counter, b):
     for _ in range(repeats):
         counter(2, b, 1)
     return (perf_counter() - start) / repeats
-
 
 def benchmark():
     full_sizes = (100, 300, 1000, 3000, 10**4)
@@ -177,7 +158,6 @@ def benchmark():
                 continue
             previous_time, previous_work = elapsed, work
             print(f"{b:16}: {elapsed:.6g}", flush=True)
-
 
 if __name__ == "__main__":
     args = sys.argv[1:]
